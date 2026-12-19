@@ -1,11 +1,10 @@
-# Vigilancia de vuelos — 2026-12-19 01:17 UTC
+# Vigilancia de vuelos — 2026-12-19 06:59 UTC
 
-Google Flights: 60 consultas (0 con vuelos, 60 sin vuelos, 0 errores, 17 rutas saltadas). Fines de semana (Ryanair + Google): 0 tarifas próximas + 1377 desde enero. Airbnb: 68 búsquedas.
+Google Flights: 360 consultas (17 con vuelos, 335 sin vuelos, 8 errores, 442 rutas saltadas). Fines de semana (Ryanair + Google): 1 tarifas próximas + 1378 desde enero. Airbnb: 68 búsquedas.
 Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); horas locales. Alojamiento: precio **total para 2 personas** con tasas de Airbnb, consultado hoy para esas fechas exactas; distancias y tiempos al centro son estimados. Sin coche: todo en tren/bus. Solo fines de semana (viernes → domingo) y destinos fuera de España.
 
 ## ⚠️ Avisos de la ejecución
 - Viaje fijo 'Fin de semana largo 27-30 noviembre' ya pasado: bórralo de config.yaml
-- Google Flights desactivado: ninguna de las primeras 60 consultas devolvió vuelos legibles: probable cambio de formato en Google Flights (prueba a actualizar fast-flights)
 
 ## 🏆 Lo mejor de hoy
 - 📅 Desde enero: Londres · vie 22/01 → dom 24/01 · ~129 € por persona con vuelo, bus y alojamiento
@@ -24,15 +23,15 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (BIQ) desde Bilbao: ~2 h 30 y ~16 € por persona y trayecto · bus Bilbao → Biarritz (ALSA/FlixBus) + bus al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Londres** (2 noches, vie 22/01 → dom 24/01):
   - 🏙️ **En el centro:**
-    - **154 € total** (77 €/noche) · Walk to Big Ben * Double Room * Wi-Fi (PORT) · ★ 4.61 (146 reseñas) · a 1,7 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1192173787482325231?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
-    - **163 € total** (82 €/noche) · Perfect sightseeing stay over · ★ 4.82 (179 reseñas) · a 1,7 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1131728842066880420?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
-    - **250 € total** (125 €/noche) · Beautiful double room w/en-suite in Covent Garden · ★ 4.63 (264 reseñas) · a 0,3 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/658615250937743112?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
+    - **207 € total** (104 €/noche) · #1 Cozy room near bigben & londoneye · ★ 4.70 (27 reseñas) · a 1,3 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1621735860092811819?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
+    - **213 € total** (106 €/noche) · “Excellent Location” 5 min walk to Oxford Street · ★ 4.58 (111 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1212269932604652926?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
+    - **228 € total** (114 €/noche) · *Reduced*Cosy B&B In Central London By The Thames · ★ 4.60 (25 reseñas) · a 1,4 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1751734623612419558?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
-    - junto al aeropuerto · **134 € total** (67 €/noche) · Closest property to Stansted airport. · ★ 4.77 (161 reseñas) · a 49,6 km del centro (~1 h 25 tren/bus [est.]) · **ahorras 20 €** frente al centro ⚠️ pero ir y volver al centro cada día (~128 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1534835618860661463?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
-    - junto al aeropuerto · **142 € total** (71 €/noche) · Double EnSuite, 5 Min to STN Airport, Free Parking · ★ 4.75 (16 reseñas) · a 47,5 km del centro (~1 h 20 tren/bus [est.]) · **ahorras 12 €** frente al centro ⚠️ pero ir y volver al centro cada día (~128 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1744450878313280381?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
-    - junto al aeropuerto · **153 € total** (76 €/noche) · Stansted's pleasurable stays. · ★ 4.98 (199 reseñas) · a 45,8 km del centro (~1 h 20 tren/bus [est.]) · **ahorras 1 €** frente al centro ⚠️ pero ir y volver al centro cada día (~120 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1012001737246151406?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
+    - junto al aeropuerto · **134 € total** (67 €/noche) · Closest property to Stansted airport. · ★ 4.77 (161 reseñas) · a 49,6 km del centro (~1 h 25 tren/bus [est.]) · **ahorras 73 €** frente al centro ⚠️ pero ir y volver al centro cada día (~128 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1534835618860661463?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
+    - afueras · **142 € total** (71 €/noche) · Walk to Westminster & Big Ben | Spacious | BAR · ★ 4.58 (232 reseñas) · a 2,2 km del centro (~20 min transporte público [est.]) · **ahorras 65 €** frente al centro (≈45 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/639631123552412271?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
+    - junto al aeropuerto · **142 € total** (71 €/noche) · Double EnSuite, 5 Min to STN Airport, Free Parking · ★ 4.75 (16 reseñas) · a 47,5 km del centro (~1 h 20 tren/bus [est.]) · **ahorras 65 €** frente al centro ⚠️ pero ir y volver al centro cada día (~128 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1744450878313280381?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Londres&checkin=2027-01-22&checkout=2027-01-24&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Londres/homes?checkin=2027-01-22&checkout=2027-01-24&adults=2)
-- 💶 **Total 2 personas** (vuelos 60 € + bus al aeropuerto ~64 € + alojamiento): durmiendo en el centro **278 €** (139 €/persona) · con el alojamiento más barato **258 €** (129 €/persona)
+- 💶 **Total 2 personas** (vuelos 60 € + bus al aeropuerto ~64 € + alojamiento): durmiendo en el centro **331 €** (165 €/persona) · con el alojamiento más barato **258 €** (129 €/persona)
 
 #### 🇧🇪 Bruselas (CRL) — 43 € ida y vuelta por persona 🔥 chollo
 - ✈️ Ida: vie 29/01 · BIQ 15:35 → CRL 17:20 (Ryanair)
@@ -41,11 +40,15 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (BIQ) desde Bilbao: ~2 h 30 y ~16 € por persona y trayecto · bus Bilbao → Biarritz (ALSA/FlixBus) + bus al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Bruselas** (2 noches, vie 29/01 → dom 31/01):
   - 🏙️ **En el centro:**
-    - **137 € total** (68 €/noche) · Budget Twin Room · ★ 4.65 (139 reseñas) · a 1,4 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1353180065954301715?check_in=2027-01-29&check_out=2027-01-31&adults=2) ✅ precio real
     - **168 € total** (84 €/noche) · Charming Brussels bedroom · ★ 4.76 (307 reseñas) · a 0,9 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1051466183057354146?check_in=2027-01-29&check_out=2027-01-31&adults=2) ✅ precio real
     - **169 € total** (84 €/noche) · Private Room in city centre Brussels  · ★ 4.88 (8 reseñas) · a 0,2 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1821380687794873154?check_in=2027-01-29&check_out=2027-01-31&adults=2) ✅ precio real
+    - **170 € total** (85 €/noche) · "The Americans of Brussels" · ★ 4.64 (363 reseñas) · a 0,3 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/49703125?check_in=2027-01-29&check_out=2027-01-31&adults=2) ✅ precio real
+  - 💸 **Más barato, fuera del centro:**
+    - afueras · **138 € total** (69 €/noche) · Charming St-Gilloise room · ★ 4.68 (242 reseñas) · a 2,2 km del centro (~20 min transporte público [est.]) · **ahorras 30 €** frente al centro (≈10 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1114246573507237491?check_in=2027-01-29&check_out=2027-01-31&adults=2) ✅ precio real
+    - junto al aeropuerto · **138 € total** (69 €/noche) · Bright 1-bedroom house in the countryside  · ★ 4.87 (280 reseñas) · a 60,8 km del centro (~1 h 40 tren/bus [est.]) · **ahorras 30 €** frente al centro ⚠️ pero ir y volver al centro cada día (~152 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/22606055?check_in=2027-01-29&check_out=2027-01-31&adults=2) ✅ precio real
+    - afueras · **141 € total** (70 €/noche) · Mikeys' Home · ★ 4.89 (239 reseñas) · a 2,3 km del centro (~20 min transporte público [est.]) · **ahorras 27 €** frente al centro (≈7 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1131066917548431365?check_in=2027-01-29&check_out=2027-01-31&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Bruselas&checkin=2027-01-29&checkout=2027-01-31&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Bruselas/homes?checkin=2027-01-29&checkout=2027-01-31&adults=2)
-- 💶 **Total 2 personas** (vuelos 86 € + bus al aeropuerto ~64 € + alojamiento): durmiendo en el centro **287 €** (143 €/persona)
+- 💶 **Total 2 personas** (vuelos 86 € + bus al aeropuerto ~64 € + alojamiento): durmiendo en el centro **318 €** (159 €/persona) · con el alojamiento más barato **288 €** (144 €/persona)
 
 #### 🇲🇦 Marrakech (RAK) — 80 € ida y vuelta por persona 🔥 chollo
 - 🧭 Sale de un aeropuerto lejano (ZAZ): solo compensa si el precio lo justifica
@@ -55,11 +58,13 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (ZAZ) desde Bilbao: ~4 h y ~25 € por persona y trayecto · bus ALSA Bilbao → Zaragoza + bus 501 al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Marrakech** (2 noches, vie 22/01 → dom 24/01):
   - 🏙️ **En el centro:**
+    - **48 € total** (24 €/noche) · Private Room with Shared Spaces · ★ 4.93 (106 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1542873496109033312?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
     - **52 € total** (26 €/noche) · Authentic in Medina AC Rooftop Access Riad itry · ★ 4.97 (35 reseñas) · a 1,2 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1534666808059022047?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
-    - **56 € total** (28 €/noche) · Chambre Majorelle - 5 min from Place Jemaa El Fna · ★ 5.00 (16 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1703620562782757863?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
-    - **74 € total** (37 €/noche) · Nour's Room · ★ 4.93 (101 reseñas) · a 1,3 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1327627996824734930?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
+    - **54 € total** (27 €/noche) · Private room, shared bathroom in Riad itry · ★ 4.81 (16 reseñas) · a 1,2 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1247697383587665261?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
+  - 💸 **Más barato, fuera del centro:**
+    - afueras · **42 € total** (21 €/noche) · Charming Room: 12 Min Walk to Marrakech Airport · ★ 4.84 (182 reseñas) · a 4,9 km del centro (~25 min transporte público [est.]) · **ahorras 6 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1367345791884652911?check_in=2027-01-22&check_out=2027-01-24&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Marrakech&checkin=2027-01-22&checkout=2027-01-24&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Marrakech/homes?checkin=2027-01-22&checkout=2027-01-24&adults=2)
-- 💶 **Total 2 personas** (vuelos 160 € + bus al aeropuerto ~100 € + alojamiento): durmiendo en el centro **312 €** (156 €/persona)
+- 💶 **Total 2 personas** (vuelos 160 € + bus al aeropuerto ~100 € + alojamiento): durmiendo en el centro **308 €** (154 €/persona) · con el alojamiento más barato **302 €** (151 €/persona)
 
 ### 🗓️ Febrero 2027
 
@@ -71,11 +76,11 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (ZAZ) desde Bilbao: ~4 h y ~25 € por persona y trayecto · bus ALSA Bilbao → Zaragoza + bus 501 al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Bérgamo** (2 noches, vie 26/02 → dom 28/02):
   - 🏙️ **En el centro:**
+    - **90 € total** (45 €/noche) · Privat Room · ★ 4.63 (515 reseñas) · a 0,8 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/33625018?check_in=2027-02-26&check_out=2027-02-28&adults=2) ✅ precio real
     - **100 € total** (50 €/noche) · Privat Room · ★ 4.68 (550 reseñas) · a 0,7 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/24825656?check_in=2027-02-26&check_out=2027-02-28&adults=2) ✅ precio real
-    - **114 € total** (57 €/noche) · Fantastic bright room with 2 steps from the center · ★ 4.77 (740 reseñas) · a 1,3 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/17324333?check_in=2027-02-26&check_out=2027-02-28&adults=2) ✅ precio real
-    - **121 € total** (60 €/noche) · Beautiful double room, bright and reserved · ★ 4.76 (581 reseñas) · a 1,3 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/15842948?check_in=2027-02-26&check_out=2027-02-28&adults=2) ✅ precio real
+    - **129 € total** (64 €/noche) · Elegant room in the center of Bergamo · ★ 4.93 (15 reseñas) · a 0,9 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1446330303520757305?check_in=2027-02-26&check_out=2027-02-28&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=B%C3%A9rgamo&checkin=2027-02-26&checkout=2027-02-28&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/B%C3%A9rgamo/homes?checkin=2027-02-26&checkout=2027-02-28&adults=2)
-- 💶 **Total 2 personas** (vuelos 172 € + bus al aeropuerto ~100 € + alojamiento): durmiendo en el centro **372 €** (186 €/persona)
+- 💶 **Total 2 personas** (vuelos 172 € + bus al aeropuerto ~100 € + alojamiento): durmiendo en el centro **362 €** (181 €/persona)
 
 #### 🇲🇦 Tánger (TNG) — 30 € ida y vuelta por persona 🔥 chollo
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
@@ -90,7 +95,8 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
     - **58 € total** (29 €/noche) · Stylish 2BR Apartment • Central Tangier • Parking · ★ 4.88 (40 reseñas) · a 0,8 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1500927787146727160?check_in=2027-02-19&check_out=2027-02-21&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
     - afueras · **48 € total** (24 €/noche) · apartment for rent (kasbah) · ★ 4.80 (76 reseñas) · a 3,4 km del centro (~20 min transporte público [est.]) · **ahorras 8 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1513046550600413210?check_in=2027-02-19&check_out=2027-02-21&adults=2) ✅ precio real
-    - afueras · **53 € total** (26 €/noche) · Luxurious apartment • Perfect location • Parking • Netflix · ★ 4.92 (144 reseñas) · a 2,3 km del centro (~20 min transporte público [est.]) · **ahorras 3 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1503851969285542044?check_in=2027-02-19&check_out=2027-02-21&adults=2) ✅ precio real
+    - afueras · **48 € total** (24 €/noche) · Apartment for rent · ★ 4.68 (74 reseñas) · a 3,5 km del centro (~20 min transporte público [est.]) · **ahorras 8 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1536294368029129777?check_in=2027-02-19&check_out=2027-02-21&adults=2) ✅ precio real
+    - afueras · **51 € total** (26 €/noche) · Entire place for rent · ★ 4.95 (39 reseñas) · a 3,5 km del centro (~20 min transporte público [est.]) · **ahorras 5 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1536122941514522056?check_in=2027-02-19&check_out=2027-02-21&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=T%C3%A1nger&checkin=2027-02-19&checkout=2027-02-21&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/T%C3%A1nger/homes?checkin=2027-02-19&checkout=2027-02-21&adults=2)
 - 💶 **Total 2 personas** (vuelos 60 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **276 €** (138 €/persona) · con el alojamiento más barato **268 €** (134 €/persona)
 
@@ -102,17 +108,19 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (MAD) desde Bilbao: ~5 h y ~40 € por persona y trayecto · tren/bus Bilbao → Madrid + Cercanías/metro al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Nador** (2 noches, vie 12/02 → dom 14/02):
   - 🏙️ **En el centro:**
-    - **41 € total** (20 €/noche) · Apartment in nador 2bedroom  · ★ 4.80 (5 reseñas) · a 1,9 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1741322734877296345?check_in=2027-02-12&check_out=2027-02-14&adults=2) ✅ precio real
     - **61 € total** (30 €/noche) · Private hotel room N6 · ★ 4.78 (40 reseñas) · a 1,1 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/941201338349977410?check_in=2027-02-12&check_out=2027-02-14&adults=2) ✅ precio real
     - **62 € total** (31 €/noche) ·  Elegant Apartment, Your Ideal Getaway · ★ 5.00 (6 reseñas) · a 1,3 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1774821683432619137?check_in=2027-02-12&check_out=2027-02-14&adults=2) ✅ precio real
+    - **63 € total** (32 €/noche) · Al Wahda • Oulad Mimoun • Nador • 1 · ★ 5.00 (18 reseñas) · a 1,3 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1692836211953409379?check_in=2027-02-12&check_out=2027-02-14&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
-    - afueras · **37 € total** (18 €/noche) · Charming house near the city center. · ★ 4.50 (20 reseñas) · a 9,3 km del centro (~35 min transporte público [est.]) · **ahorras 4 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1727714506516426291?check_in=2027-02-12&check_out=2027-02-14&adults=2) ✅ precio real
+    - afueras · **37 € total** (18 €/noche) · Charming house near the city center. · ★ 4.50 (20 reseñas) · a 9,3 km del centro (~35 min transporte público [est.]) · **ahorras 24 €** frente al centro (≈4 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1727714506516426291?check_in=2027-02-12&check_out=2027-02-14&adults=2) ✅ precio real
+    - afueras · **50 € total** (25 €/noche) · 2 bedrooms, 3 beds, terrace with views, free Wi-Fi · ★ 4.63 (16 reseñas) · a 2,5 km del centro (~20 min transporte público [est.]) · **ahorras 11 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1194022552874902427?check_in=2027-02-12&check_out=2027-02-14&adults=2) ✅ precio real
+    - afueras · **52 € total** (26 €/noche) · Apartment 4 · ★ 4.92 (12 reseñas) · a 10,6 km del centro (~40 min transporte público [est.]) · **ahorras 9 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1453645062923841543?check_in=2027-02-12&check_out=2027-02-14&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Nador&checkin=2027-02-12&checkout=2027-02-14&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Nador/homes?checkin=2027-02-12&checkout=2027-02-14&adults=2)
-- 💶 **Total 2 personas** (vuelos 76 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **277 €** (138 €/persona) · con el alojamiento más barato **273 €** (136 €/persona)
+- 💶 **Total 2 personas** (vuelos 76 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **297 €** (148 €/persona) · con el alojamiento más barato **273 €** (136 €/persona)
 
 ### 🗓️ Marzo 2027
 
-#### 🇲🇦 Agadir (AGA) — 51 € ida y vuelta por persona 🔥 chollo
+#### 🇲🇦 Agadir (AGA) — 50 € ida y vuelta por persona 🔥 chollo
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
 - ✈️ Ida: vie 05/03 · MAD 09:55 → AGA 11:15 (Ryanair)
 - ✈️ Vuelta: dom 07/03 · AGA 17:35 → MAD 20:50
@@ -121,17 +129,31 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🏠 **Alojamiento 2 personas · Agadir** (2 noches, vie 05/03 → dom 07/03):
   - 🏙️ **En el centro:**
     - **55 € total** (28 €/noche) · Moroccan bed and breakfasts  · ★ 5.00 (6 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1810043883707830146?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
-    - **55 € total** (28 €/noche) · 1 bedroom apartment in Agadir - hay el Mohamamdi  · ★ 5.00 (9 reseñas) · a 0,5 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1795471340806819721?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
-    - **68 € total** (34 €/noche) · Private room with bathroom · ★ 4.95 (163 reseñas) · a 1,2 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/20137065?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
+    - **64 € total** (32 €/noche) · Room in Villa Agadir, quiet area · ★ 5.00 (37 reseñas) · a 1,7 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1302212303612217493?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
+    - **67 € total** (34 €/noche) · Bright city center studio, bedroom and living room · ★ 4.86 (43 reseñas) · a 0,7 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1278448189905219927?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
     - afueras · **45 € total** (22 €/noche) · Cozy Twin Room in Tamraght – 10min Walk to Beach · ★ 4.92 (36 reseñas) · a 12,2 km del centro (~45 min transporte público [est.]) · **ahorras 10 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1570386922563324846?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
     - junto al aeropuerto · **47 € total** (24 €/noche) · Cozy Apartment for Rent in Amhaych Ikhourban
  · ★ 4.88 (16 reseñas) · a 20,7 km del centro (~45 min tren/bus [est.]) · **ahorras 8 €** frente al centro ⚠️ pero ir y volver al centro cada día (~72 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1766028856343121016?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
-    - afueras · **48 € total** (24 €/noche) · Beautiful beachfront apartment in Anza Agadir  · ★ 5.00 (17 reseñas) · a 6,3 km del centro (~30 min transporte público [est.]) · **ahorras 7 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1724172079024019281?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
+    - afueras · **48 € total** (24 €/noche) · Room with terrace and ocean view from the bed · ★ 4.95 (22 reseñas) · a 12,4 km del centro (~45 min transporte público [est.]) · **ahorras 7 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1717554731292789344?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Agadir&checkin=2027-03-05&checkout=2027-03-07&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Agadir/homes?checkin=2027-03-05&checkout=2027-03-07&adults=2)
-- 💶 **Total 2 personas** (vuelos 103 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **318 €** (159 €/persona) · con el alojamiento más barato **308 €** (154 €/persona)
+- 💶 **Total 2 personas** (vuelos 101 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **316 €** (158 €/persona) · con el alojamiento más barato **306 €** (153 €/persona)
 
-#### 🇮🇹 Palermo (PMO) — 54 € ida y vuelta por persona 🔥 chollo
+#### 🇲🇦 Rabat (RBA) — 54 € ida y vuelta por persona 🔥 chollo
+- 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
+- ✈️ Ida: vie 05/03 · MAD 20:40 → RBA 21:20 (Ryanair)
+- ✈️ Vuelta: dom 07/03 · RBA 14:25 → MAD 17:05
+- 🗓️ 2 noches · [ver vuelo en Ryanair](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-03-05&dateIn=2027-03-07&originIata=MAD&destinationIata=RBA&isReturn=true)
+- 🚌 Llegar al aeropuerto (MAD) desde Bilbao: ~5 h y ~40 € por persona y trayecto · tren/bus Bilbao → Madrid + Cercanías/metro al aeropuerto [est.]
+- 🏠 **Alojamiento 2 personas · Rabat** (2 noches, vie 05/03 → dom 07/03):
+  - 🏙️ **En el centro:**
+    - **37 € total** (18 €/noche) · charming room · ★ 4.85 (65 reseñas) · a 0,5 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/802282551546519867?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
+    - **39 € total** (20 €/noche) · traditional double room · ★ 4.68 (31 reseñas) · a 0,3 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1241518622488016125?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
+    - **60 € total** (30 €/noche) · Authentic Room in a Riad – Medina · ★ 4.88 (8 reseñas) · a 0,9 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1825491071319423506?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
+  - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Rabat&checkin=2027-03-05&checkout=2027-03-07&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Rabat/homes?checkin=2027-03-05&checkout=2027-03-07&adults=2)
+- 💶 **Total 2 personas** (vuelos 109 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **306 €** (153 €/persona)
+
+#### 🇮🇹 Palermo (PMO) — 55 € ida y vuelta por persona 🔥 chollo
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
 - ✈️ Ida: vie 05/03 · MAD 21:25 → PMO 23:55 (Ryanair)
 - ✈️ Vuelta: dom 07/03 · PMO 09:40 → MAD 12:20
@@ -143,21 +165,7 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
     - **88 € total** (44 €/noche) · House "Erika" in Palazzo Graffeo · ★ 4.76 (441 reseñas) · a 0,5 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/30588447?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
     - **90 € total** (45 €/noche) · 'U Zicculu - Sicilian Carousel - 19082053C210299 · ★ 4.75 (234 reseñas) · a 0,3 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/24411461?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Palermo&checkin=2027-03-05&checkout=2027-03-07&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Palermo/homes?checkin=2027-03-05&checkout=2027-03-07&adults=2)
-- 💶 **Total 2 personas** (vuelos 109 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **353 €** (176 €/persona)
-
-#### 🇲🇦 Rabat (RBA) — 58 € ida y vuelta por persona 🔥 chollo
-- 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
-- ✈️ Ida: vie 05/03 · MAD 20:40 → RBA 21:20 (Ryanair)
-- ✈️ Vuelta: dom 07/03 · RBA 14:25 → MAD 17:05
-- 🗓️ 2 noches · [ver vuelo en Ryanair](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-03-05&dateIn=2027-03-07&originIata=MAD&destinationIata=RBA&isReturn=true)
-- 🚌 Llegar al aeropuerto (MAD) desde Bilbao: ~5 h y ~40 € por persona y trayecto · tren/bus Bilbao → Madrid + Cercanías/metro al aeropuerto [est.]
-- 🏠 **Alojamiento 2 personas · Rabat** (2 noches, vie 05/03 → dom 07/03):
-  - 🏙️ **En el centro:**
-    - **39 € total** (20 €/noche) · traditional double room · ★ 4.68 (31 reseñas) · a 0,3 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1241518622488016125?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
-    - **60 € total** (30 €/noche) · Authentic Room in a Riad – Medina · ★ 4.88 (8 reseñas) · a 0,9 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1825491071319423506?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
-    - **84 € total** (42 €/noche) · Warm 1BR with Balcony in the Heart of Rabat · ★ 5.00 (10 reseñas) · a 1,3 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1820577815949404870?check_in=2027-03-05&check_out=2027-03-07&adults=2) ✅ precio real
-  - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Rabat&checkin=2027-03-05&checkout=2027-03-07&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Rabat/homes?checkin=2027-03-05&checkout=2027-03-07&adults=2)
-- 💶 **Total 2 personas** (vuelos 116 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **315 €** (158 €/persona)
+- 💶 **Total 2 personas** (vuelos 110 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **354 €** (177 €/persona)
 
 ### 🗓️ Abril 2027
 
@@ -172,11 +180,11 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
     - **235 € total** (118 €/noche) · Venezia Bella, Venezia · ★ 4.86 (115 reseñas) · a 0,9 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/994567561554408677?check_in=2027-04-16&check_out=2027-04-18&adults=2) ✅ precio real
     - **236 € total** (118 €/noche) · Gina's House-Camera A-small double · ★ 4.84 (415 reseñas) · a 1,0 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/563478100782390018?check_in=2027-04-16&check_out=2027-04-18&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
-    - afueras · **128 € total** (64 €/noche) · Casa Gennaro - Single/Double room · ★ 4.78 (348 reseñas) · a 8,1 km del centro (~35 min transporte público [est.]) · **ahorras 56 €** frente al centro (≈36 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/38562458?check_in=2027-04-16&check_out=2027-04-18&adults=2) ✅ precio real
+    - afueras · **112 € total** (56 €/noche) · Artisan’s Apartment Venice  · ★ 4.80 (5 reseñas) · a 7,6 km del centro (~30 min transporte público [est.]) · **ahorras 72 €** frente al centro (≈52 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1808021954698400412?check_in=2027-04-16&check_out=2027-04-18&adults=2) ✅ precio real
+    - afueras · **128 € total** (64 €/noche) · Lovely Single/Double room · ★ 4.76 (339 reseñas) · a 8,1 km del centro (~35 min transporte público [est.]) · **ahorras 56 €** frente al centro (≈36 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/34437040?check_in=2027-04-16&check_out=2027-04-18&adults=2) ✅ precio real
     - afueras · **150 € total** (75 €/noche) · At Mauro's Home · ★ 4.54 (681 reseñas) · a 7,9 km del centro (~30 min transporte público [est.]) · **ahorras 34 €** frente al centro (≈14 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/17018367?check_in=2027-04-16&check_out=2027-04-18&adults=2) ✅ precio real
-    - afueras · **164 € total** (82 €/noche) · Ca' Tintoretto_Room 1 · ★ 4.97 (998 reseñas) · a 7,7 km del centro (~30 min transporte público [est.]) · **ahorras 20 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/23051044?check_in=2027-04-16&check_out=2027-04-18&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Venecia&checkin=2027-04-16&checkout=2027-04-18&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Venecia/homes?checkin=2027-04-16&checkout=2027-04-18&adults=2)
-- 💶 **Total 2 personas** (vuelos 226 € + bus al aeropuerto ~12 € + alojamiento): durmiendo en el centro **422 €** (211 €/persona) · con el alojamiento más barato **366 €** (183 €/persona)
+- 💶 **Total 2 personas** (vuelos 226 € + bus al aeropuerto ~12 € + alojamiento): durmiendo en el centro **422 €** (211 €/persona) · con el alojamiento más barato **350 €** (175 €/persona)
 
 #### 🇬🇧 Edimburgo (EDI) — 110 € ida y vuelta por persona 🔥 chollo
 - ✈️ Ida: vie 30/04 · SDR 21:05 → EDI 22:25 (Ryanair)
@@ -186,8 +194,8 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🏠 **Alojamiento 2 personas · Edimburgo** (2 noches, vie 30/04 → dom 02/05):
   - 🏙️ **En el centro:**
     - **228 € total** (114 €/noche) · A bedroom in Abbeyhill · ★ 4.68 (102 reseñas) · a 1,2 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/998550655841611030?check_in=2027-04-30&check_out=2027-05-02&adults=2) ✅ precio real
+    - **258 € total** (129 €/noche) · Room 8, Twin Single Beds, Kinnaird Hotel · ★ 4.55 (186 reseñas) · a 1,8 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/51604253?check_in=2027-04-30&check_out=2027-05-02&adults=2) ✅ precio real
     - **264 € total** (132 €/noche) · L,s · ★ 4.97 (173 reseñas) · a 1,8 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1198516010198935959?check_in=2027-04-30&check_out=2027-05-02&adults=2) ✅ precio real
-    - **270 € total** (135 €/noche) · Rm3-Best Area-Classic Flat-15min Walk to Centre · ★ 4.74 (391 reseñas) · a 1,1 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/16367464?check_in=2027-04-30&check_out=2027-05-02&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
     - afueras · **139 € total** (70 €/noche) · Double Bedroom in Wee Midterrace Home · ★ 4.98 (175 reseñas) · a 5,4 km del centro (~25 min transporte público [est.]) · **ahorras 89 €** frente al centro (≈69 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1282030555258885373?check_in=2027-04-30&check_out=2027-05-02&adults=2) ✅ precio real
     - afueras · **175 € total** (88 €/noche) · Comfy, quiet double room on scenic coastal route · ★ 4.96 (295 reseñas) · a 14,3 km del centro (~50 min transporte público [est.]) · **ahorras 53 €** frente al centro (≈33 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/15515589?check_in=2027-04-30&check_out=2027-05-02&adults=2) ✅ precio real
@@ -206,15 +214,15 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
     - **262 € total** (131 €/noche) · Cozy City Center Ensuite Room · ★ 4.87 (46 reseñas) · a 1,9 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1566915146506568056?check_in=2027-04-23&check_out=2027-04-25&adults=2) ✅ precio real
     - **278 € total** (139 €/noche) · The Yellow Room @The Royal Lodge · ★ 4.90 (139 reseñas) · a 1,2 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1044306855107095092?check_in=2027-04-23&check_out=2027-04-25&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
+    - afueras · **113 € total** (56 €/noche) · Cosy room in Dublin · ★ 4.57 (21 reseñas) · a 13,1 km del centro (~45 min transporte público [est.]) · **ahorras 85 €** frente al centro (≈65 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1765933397800454918?check_in=2027-04-23&check_out=2027-04-25&adults=2) ✅ precio real
     - afueras · **126 € total** (63 €/noche) · Spacious Room w. shared bathroom · ★ 4.70 (275 reseñas) · a 9,4 km del centro (~35 min transporte público [est.]) · **ahorras 72 €** frente al centro (≈52 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1124638301471202522?check_in=2027-04-23&check_out=2027-04-25&adults=2) ✅ precio real
-    - afueras · **140 € total** (70 €/noche) · Bright Cosy Double Room in 3 Bed Family Home · ★ 4.64 (22 reseñas) · a 4,2 km del centro (~25 min transporte público [est.]) · **ahorras 58 €** frente al centro (≈38 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1729278015827705078?check_in=2027-04-23&check_out=2027-04-25&adults=2) ✅ precio real
-    - afueras · **166 € total** (83 €/noche) · Ground floor double-bedroom · ★ 4.68 (57 reseñas) · a 3,9 km del centro (~20 min transporte público [est.]) · **ahorras 32 €** frente al centro (≈12 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1436117435794378472?check_in=2027-04-23&check_out=2027-04-25&adults=2) ✅ precio real
+    - afueras · **164 € total** (82 €/noche) · Safe terenure stay, steps from bushy park · ★ 4.50 (12 reseñas) · a 4,1 km del centro (~25 min transporte público [est.]) · **ahorras 34 €** frente al centro (≈14 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1728211460019758851?check_in=2027-04-23&check_out=2027-04-25&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Dubl%C3%ADn&checkin=2027-04-23&checkout=2027-04-25&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Dubl%C3%ADn/homes?checkin=2027-04-23&checkout=2027-04-25&adults=2)
-- 💶 **Total 2 personas** (vuelos 162 € + bus al aeropuerto ~64 € + alojamiento): durmiendo en el centro **424 €** (212 €/persona) · con el alojamiento más barato **352 €** (176 €/persona)
+- 💶 **Total 2 personas** (vuelos 162 € + bus al aeropuerto ~64 € + alojamiento): durmiendo en el centro **424 €** (212 €/persona) · con el alojamiento más barato **339 €** (169 €/persona)
 
 ### 🗓️ Mayo 2027
 
-#### 🇮🇹 Milán (MXP) — 62 € ida y vuelta por persona 🔥 chollo
+#### 🇮🇹 Milán (MXP) — 69 € ida y vuelta por persona 🔥 chollo
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
 - ✈️ Ida: vie 21/05 · MAD 09:20 → MXP 11:30 (Ryanair)
 - ✈️ Vuelta: dom 23/05 · MXP 09:00 → MAD 11:20
@@ -222,15 +230,13 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (MAD) desde Bilbao: ~5 h y ~40 € por persona y trayecto · tren/bus Bilbao → Madrid + Cercanías/metro al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Milán** (2 noches, vie 21/05 → dom 23/05):
   - 🏙️ **En el centro:**
+    - **140 € total** (70 €/noche) · navigli attic · ★ 4.62 (113 reseñas) · a 2,0 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/990444750720773563?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
     - **187 € total** (94 €/noche) · Chic & Cheap Apt 3 in Porta Venezia · ★ 4.52 (717 reseñas) · a 1,7 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/17695350?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
     - **196 € total** (98 €/noche) · Bright flat just 20 minutes walk from Milan center · ★ 4.63 (754 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/4798350?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
-    - **201 € total** (100 €/noche) · BlueApartment · ★ 4.64 (105 reseñas) · a 1,4 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1575394216186376797?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
-    - afueras · **126 € total** (63 €/noche) · cozy room with your own bathroom · ★ 4.77 (698 reseñas) · a 5,8 km del centro (~25 min transporte público [est.]) · **ahorras 61 €** frente al centro (≈41 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/4581231?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
-    - junto al aeropuerto · **131 € total** (66 €/noche) · Casa Erica apartment Malpensa Airport · ★ 4.57 (126 reseñas) · a 36,2 km del centro (~1 h 05 tren/bus [est.]) · **ahorras 56 €** frente al centro ⚠️ pero ir y volver al centro cada día (~104 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/775234670991820599?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
-    - junto al aeropuerto · **138 € total** (69 €/noche) · B&B Malpensa da Joe · ★ 4.81 (738 reseñas) · a 43,5 km del centro (~1 h 15 tren/bus [est.]) · **ahorras 49 €** frente al centro ⚠️ pero ir y volver al centro cada día (~120 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/629403799322388308?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
+    - junto al aeropuerto · **138 € total** (69 €/noche) · B&B Malpensa da Joe · ★ 4.81 (738 reseñas) · a 43,5 km del centro (~1 h 15 tren/bus [est.]) · **ahorras 2 €** frente al centro ⚠️ pero ir y volver al centro cada día (~120 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/629403799322388308?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Mil%C3%A1n&checkin=2027-05-21&checkout=2027-05-23&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Mil%C3%A1n/homes?checkin=2027-05-21&checkout=2027-05-23&adults=2)
-- 💶 **Total 2 personas** (vuelos 125 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **472 €** (236 €/persona) · con el alojamiento más barato **411 €** (205 €/persona)
+- 💶 **Total 2 personas** (vuelos 139 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **439 €** (219 €/persona) · con el alojamiento más barato **437 €** (218 €/persona)
 
 #### 🇵🇹 Faro (FAO) — 76 € ida y vuelta por persona 🔥 chollo
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
@@ -242,7 +248,7 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
   - 🏙️ **En el centro:**
     - **90 € total** (45 €/noche) · Room 1 in Faro with shared bathroom · ★ 4.58 (215 reseñas) · a 0,6 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/23660074?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
     - **104 € total** (52 €/noche) · Cozy 1 bedroom in Faro · ★ 4.83 (317 reseñas) · a 1,2 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/21094205?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
-    - **105 € total** (52 €/noche) · Bedroom #2 with shared bathroom · ★ 4.83 (543 reseñas) · a 1,9 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/586337898751342318?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
+    - **105 € total** (52 €/noche) · Bedroom #1 with shared bathroom · ★ 4.80 (523 reseñas) · a 1,9 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/586338647549469287?check_in=2027-05-21&check_out=2027-05-23&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Faro&checkin=2027-05-21&checkout=2027-05-23&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Faro/homes?checkin=2027-05-21&checkout=2027-05-23&adults=2)
 - 💶 **Total 2 personas** (vuelos 152 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **402 €** (201 €/persona)
 
@@ -254,11 +260,11 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (MAD) desde Bilbao: ~5 h y ~40 € por persona y trayecto · tren/bus Bilbao → Madrid + Cercanías/metro al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Varsovia** (2 noches, vie 07/05 → dom 09/05):
   - 🏙️ **En el centro:**
+    - **70 € total** (35 €/noche) · Centrum/Świętokrzyska Double Room #3 with shower · ★ 4.59 (578 reseñas) · a 0,5 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/9288192?check_in=2027-05-07&check_out=2027-05-09&adults=2) ✅ precio real
     - **76 € total** (38 €/noche) · Double room Warsaw · ★ 4.89 (659 reseñas) · a 2,0 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/53687586?check_in=2027-05-07&check_out=2027-05-09&adults=2) ✅ precio real
-    - **91 € total** (46 €/noche) · ♥ B&B in the Heart of Warsaw ♥ · ★ 4.80 (1344 reseñas) · a 0,4 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/6919470?check_in=2027-05-07&check_out=2027-05-09&adults=2) ✅ precio real
-    - **92 € total** (46 €/noche) · Central Warsaw Studio "Zgoda BLUE" · ★ 4.86 (973 reseñas) · a 0,2 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/22135033?check_in=2027-05-07&check_out=2027-05-09&adults=2) ✅ precio real
+    - **90 € total** (45 €/noche) · ClickTheFlat Sienna Street 86 AP-2 Room 3 · ★ 4.78 (110 reseñas) · a 1,4 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/28492695?check_in=2027-05-07&check_out=2027-05-09&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Varsovia&checkin=2027-05-07&checkout=2027-05-09&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Varsovia/homes?checkin=2027-05-07&checkout=2027-05-09&adults=2)
-- 💶 **Total 2 personas** (vuelos 168 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **404 €** (202 €/persona)
+- 💶 **Total 2 personas** (vuelos 168 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **398 €** (199 €/persona)
 
 ### 🗓️ Junio 2027
 
@@ -271,14 +277,14 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🏠 **Alojamiento 2 personas · Roma** (2 noches, vie 18/06 → dom 20/06):
   - 🏙️ **En el centro:**
     - **173 € total** (86 €/noche) · Sunny double room 2 near the station+ breakfast · ★ 4.82 (509 reseñas) · a 1,9 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/22607838?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
-    - **196 € total** (98 €/noche) · Splendid cozy big room near the subway ! #15 · ★ 4.60 (285 reseñas) · a 2,0 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/894252213665002461?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
-    - **204 € total** (102 €/noche) · Small double room · ★ 4.66 (157 reseñas) · a 0,7 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1196302550694091083?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
+    - **194 € total** (97 €/noche) · Historical building, private room · ★ 4.92 (85 reseñas) · a 1,8 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/2732540?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
+    - **200 € total** (100 €/noche) · Double room with shared bathroom · ★ 4.82 (56 reseñas) · a 0,7 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/576552026578281684?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
-    - junto al aeropuerto · **148 € total** (74 €/noche) · Aura L.T. – Room near the airport · ★ 4.84 (25 reseñas) · a 24,8 km del centro (~50 min tren/bus [est.]) · **ahorras 25 €** frente al centro ⚠️ pero ir y volver al centro cada día (~80 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1621901592665706525?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
-    - junto al aeropuerto · **160 € total** (80 €/noche) · Rooms Mc · ★ 4.73 (26 reseñas) · a 25,6 km del centro (~55 min tren/bus [est.]) · **ahorras 13 €** frente al centro ⚠️ pero ir y volver al centro cada día (~80 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1152884427562596736?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
-    - junto al aeropuerto · **160 € total** (80 €/noche) · M&C tourist accommodation · ★ 4.67 (169 reseñas) · a 25,5 km del centro (~55 min tren/bus [est.]) · **ahorras 13 €** frente al centro ⚠️ pero ir y volver al centro cada día (~80 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/875291635902514215?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
+    - afueras · **128 € total** (64 €/noche) · Stanza Portuense Forlanini · ★ 4.86 (78 reseñas) · a 6,0 km del centro (~30 min transporte público [est.]) · **ahorras 45 €** frente al centro (≈25 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1153567242600833805?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
+    - afueras · **136 € total** (68 €/noche) · Pier’s Friendly Room · ★ 4.87 (70 reseñas) · a 7,1 km del centro (~30 min transporte público [est.]) · **ahorras 37 €** frente al centro (≈17 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1440435527405770183?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
+    - junto al aeropuerto · **148 € total** (74 €/noche) · Aura L.T. – Room near the airport · ★ 4.85 (26 reseñas) · a 24,8 km del centro (~50 min tren/bus [est.]) · **ahorras 25 €** frente al centro ⚠️ pero ir y volver al centro cada día (~80 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1621901592665706525?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Roma&checkin=2027-06-18&checkout=2027-06-20&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Roma/homes?checkin=2027-06-18&checkout=2027-06-20&adults=2)
-- 💶 **Total 2 personas** (vuelos 191 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **524 €** (262 €/persona) · con el alojamiento más barato **499 €** (249 €/persona)
+- 💶 **Total 2 personas** (vuelos 189 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **522 €** (261 €/persona) · con el alojamiento más barato **477 €** (239 €/persona)
 
 #### 🇵🇹 Oporto (OPO) — 99 € ida y vuelta por persona 🔥 chollo
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
@@ -290,7 +296,7 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
   - 🏙️ **En el centro:**
     - **103 € total** (52 €/noche) · Microloft in the heart of Porto · ★ 4.61 (18 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1738332958715166099?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
     - **104 € total** (52 €/noche) · Paraíso Corner Room II · ★ 4.80 (665 reseñas) · a 1,8 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/18724078?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
-    - **119 € total** (60 €/noche) · Great location,Wc private, trendy neighborhood · ★ 4.93 (106 reseñas) · a 0,6 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1083382677594771951?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
+    - **104 € total** (52 €/noche) · Paraíso Corner Room · ★ 4.87 (702 reseñas) · a 1,9 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/17558571?check_in=2027-06-18&check_out=2027-06-20&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Oporto&checkin=2027-06-18&checkout=2027-06-20&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Oporto/homes?checkin=2027-06-18&checkout=2027-06-20&adults=2)
 - 💶 **Total 2 personas** (vuelos 198 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **461 €** (230 €/persona)
 
@@ -304,7 +310,7 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
   - 🏙️ **En el centro:**
     - **102 € total** (51 €/noche) · peculiar room in Porta Palazzo · ★ 4.66 (424 reseñas) · a 0,9 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/3682992?check_in=2027-06-25&check_out=2027-06-27&adults=2) ✅ precio real
     - **126 € total** (63 €/noche) · Silvia's home · ★ 4.85 (322 reseñas) · a 0,9 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/20767606?check_in=2027-06-25&check_out=2027-06-27&adults=2) ✅ precio real
-    - **130 € total** (65 €/noche) · Bea cit Turin apartment · ★ 4.62 (189 reseñas) · a 1,7 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1139547292966263337?check_in=2027-06-25&check_out=2027-06-27&adults=2) ✅ precio real
+    - **128 € total** (64 €/noche) · Casa Regina Luxury room 2 · ★ 4.80 (20 reseñas) · a 1,8 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1702107051994210920?check_in=2027-06-25&check_out=2027-06-27&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
     - afueras · **86 € total** (43 €/noche) · Private room with keys and independent doorway · ★ 4.84 (1002 reseñas) · a 3,0 km del centro (~20 min transporte público [est.]) · **ahorras 16 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/9890991?check_in=2027-06-25&check_out=2027-06-27&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Tur%C3%ADn&checkin=2027-06-25&checkout=2027-06-27&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Tur%C3%ADn/homes?checkin=2027-06-25&checkout=2027-06-27&adults=2)
@@ -320,17 +326,17 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (MAD) desde Bilbao: ~5 h y ~40 € por persona y trayecto · tren/bus Bilbao → Madrid + Cercanías/metro al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Marsella** (2 noches, vie 02/07 → dom 04/07):
   - 🏙️ **En el centro:**
+    - **117 € total** (58 €/noche) · Room in spacious shared appartement. · ★ 5.00 (8 reseñas) · a 0,6 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1492545543124239285?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
     - **118 € total** (59 €/noche) · Nice studio with elevator, Boulevard Longchamp · ★ 4.68 (657 reseñas) · a 1,6 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/53212027?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
     - **118 € total** (59 €/noche) · Private room in Bld Longchamp apartment · ★ 4.91 (855 reseñas) · a 1,8 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/38929950?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
-    - **130 € total** (65 €/noche) · Room for rent (2 beds) in apartment, 70m2 · ★ 4.98 (108 reseñas) · a 1,4 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1478841264455352804?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
-    - junto al aeropuerto · **70 € total** (35 €/noche) · Room with balcony · ★ 4.92 (181 reseñas) · a 18,7 km del centro (~45 min tren/bus [est.]) · **ahorras 48 €** frente al centro ⚠️ pero ir y volver al centro cada día (~72 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1139773562837854288?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
-    - junto al aeropuerto · **90 € total** (45 €/noche) · Japanese bedroom ideal for 1 person · ★ 4.60 (5 reseñas) · a 18,4 km del centro (~45 min tren/bus [est.]) · **ahorras 28 €** frente al centro ⚠️ pero ir y volver al centro cada día (~72 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1744501554099602550?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
-    - afueras · **110 € total** (55 €/noche) · Annex with Terrace and Sea View · ★ 4.96 (25 reseñas) · a 9,0 km del centro (~35 min transporte público [est.]) · **ahorras 8 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1685412237255881876?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
+    - junto al aeropuerto · **70 € total** (35 €/noche) · Room with balcony · ★ 4.92 (181 reseñas) · a 18,7 km del centro (~45 min tren/bus [est.]) · **ahorras 47 €** frente al centro ⚠️ pero ir y volver al centro cada día (~72 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1139773562837854288?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
+    - junto al aeropuerto · **90 € total** (45 €/noche) · Japanese bedroom ideal for 1 person · ★ 4.60 (5 reseñas) · a 18,4 km del centro (~45 min tren/bus [est.]) · **ahorras 27 €** frente al centro ⚠️ pero ir y volver al centro cada día (~72 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1744501554099602550?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
+    - afueras · **110 € total** (55 €/noche) · Annex with Terrace and Sea View · ★ 4.96 (25 reseñas) · a 9,0 km del centro (~35 min transporte público [est.]) · **ahorras 7 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1685412237255881876?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Marsella&checkin=2027-07-02&checkout=2027-07-04&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Marsella/homes?checkin=2027-07-02&checkout=2027-07-04&adults=2)
-- 💶 **Total 2 personas** (vuelos 208 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **486 €** (243 €/persona) · con el alojamiento más barato **438 €** (219 €/persona)
+- 💶 **Total 2 personas** (vuelos 208 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **485 €** (242 €/persona) · con el alojamiento más barato **438 €** (219 €/persona)
 
-#### 🇭🇺 Budapest (BUD) — 135 € ida y vuelta por persona 🔥 chollo
+#### 🇭🇺 Budapest (BUD) — 140 € ida y vuelta por persona 🔥 chollo
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
 - ✈️ Ida: vie 02/07 · MAD 10:05 → BUD 13:15 (Ryanair)
 - ✈️ Vuelta: dom 04/07 · BUD 16:50 → MAD 20:10
@@ -338,17 +344,13 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (MAD) desde Bilbao: ~5 h y ~40 € por persona y trayecto · tren/bus Bilbao → Madrid + Cercanías/metro al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Budapest** (2 noches, vie 02/07 → dom 04/07):
   - 🏙️ **En el centro:**
+    - **80 € total** (40 €/noche) · Green Bridge Hostel & Apartments room GREEN · ★ 4.59 (46 reseñas) · a 1,6 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/47251675?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
     - **126 € total** (63 €/noche) · Quiet apartment in the center of Buda side · ★ 4.66 (681 reseñas) · a 1,7 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/45956166?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
     - **137 € total** (68 €/noche) · Varsanyi Apartment · ★ 4.94 (316 reseñas) · a 1,4 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/20232313?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
-    - **138 € total** (69 €/noche) · Stylish, new apartment near Buda Castle · ★ 4.77 (178 reseñas) · a 1,3 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/19445708?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
-  - 💸 **Más barato, fuera del centro:**
-    - afueras · **95 € total** (48 €/noche) · Corvin district, cozy apartment for couples · ★ 4.63 (297 reseñas) · a 2,6 km del centro (~20 min transporte público [est.]) · **ahorras 31 €** frente al centro (≈11 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/843454071838970087?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
-    - junto al aeropuerto · **106 € total** (53 €/noche) · Lovable apartment, easy transfer to city center! · ★ 4.58 (77 reseñas) · a 17,3 km del centro (~45 min tren/bus [est.]) · **ahorras 20 €** frente al centro ⚠️ pero ir y volver al centro cada día (~64 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/33596006?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
-    - afueras · **110 € total** (55 €/noche) · Cozy Guesthouse Retreat · ★ 4.74 (251 reseñas) · a 7,9 km del centro (~30 min transporte público [est.]) · **ahorras 16 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/968791911553868801?check_in=2027-07-02&check_out=2027-07-04&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Budapest&checkin=2027-07-02&checkout=2027-07-04&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Budapest/homes?checkin=2027-07-02&checkout=2027-07-04&adults=2)
-- 💶 **Total 2 personas** (vuelos 270 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **556 €** (278 €/persona) · con el alojamiento más barato **525 €** (262 €/persona)
+- 💶 **Total 2 personas** (vuelos 279 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **519 €** (260 €/persona)
 
-#### 🇵🇹 Lisboa (LIS) — 159 € ida y vuelta por persona
+#### 🇵🇹 Lisboa (LIS) — 158 € ida y vuelta por persona
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
 - ✈️ Ida: vie 16/07 · MAD 18:05 → LIS 18:35 (Ryanair)
 - ✈️ Vuelta: dom 18/07 · LIS 20:55 → MAD 23:15
@@ -359,8 +361,10 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
     - **76 € total** (38 €/noche) · Double room in shared apartment · ★ 4.80 (270 reseñas) · a 1,6 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/726650044647448335?check_in=2027-07-16&check_out=2027-07-18&adults=2) ✅ precio real
     - **108 € total** (54 €/noche) · Private Room in Lisbon's Historic Center · ★ 4.72 (46 reseñas) · a 0,8 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1648103864045074894?check_in=2027-07-16&check_out=2027-07-18&adults=2) ✅ precio real
     - **115 € total** (58 €/noche) · Double room with private bath FS1- Suite 1 · ★ 4.58 (272 reseñas) · a 1,2 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/34048970?check_in=2027-07-16&check_out=2027-07-18&adults=2) ✅ precio real
+  - 💸 **Más barato, fuera del centro:**
+    - afueras · **59 € total** (30 €/noche) · Double Room  Almada shared bath · ★ 4.83 (66 reseñas) · a 5,0 km del centro (~25 min transporte público [est.]) · **ahorras 17 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1468683962392662919?check_in=2027-07-16&check_out=2027-07-18&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Lisboa&checkin=2027-07-16&checkout=2027-07-18&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Lisboa/homes?checkin=2027-07-16&checkout=2027-07-18&adults=2)
-- 💶 **Total 2 personas** (vuelos 318 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **554 €** (277 €/persona)
+- 💶 **Total 2 personas** (vuelos 316 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **552 €** (276 €/persona) · con el alojamiento más barato **535 €** (267 €/persona)
 
 ### 🗓️ Agosto 2027
 
@@ -372,13 +376,13 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (MAD) desde Bilbao: ~5 h y ~40 € por persona y trayecto · tren/bus Bilbao → Madrid + Cercanías/metro al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Pisa** (2 noches, vie 20/08 → dom 22/08):
   - 🏙️ **En el centro:**
+    - **136 € total** (68 €/noche) · The Ancient Arches · ★ 4.91 (671 reseñas) · a 1,0 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/21591206?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
     - **140 € total** (70 €/noche) · crystal room · ★ 4.63 (16 reseñas) · a 0,3 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/754804000310226811?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
-    - **142 € total** (71 €/noche) · Dreamers house Green · ★ 4.79 (547 reseñas) · a 1,0 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/32734972?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
     - **142 € total** (71 €/noche) · Dreamers House Yellow · ★ 4.88 (200 reseñas) · a 0,8 km del centro (~10 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/1143910889238350768?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
-    - afueras · **113 € total** (56 €/noche) · At Lucia's house, double room with private bathroom · ★ 4.78 (271 reseñas) · a 2,4 km del centro (~20 min transporte público [est.]) · **ahorras 27 €** frente al centro (≈7 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/17174576?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
+    - afueras · **114 € total** (57 €/noche) · At Lucia's house, double room with private bathroom · ★ 4.78 (271 reseñas) · a 2,4 km del centro (~20 min transporte público [est.]) · **ahorras 22 €** frente al centro (≈2 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/17174576?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Pisa&checkin=2027-08-20&checkout=2027-08-22&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Pisa/homes?checkin=2027-08-20&checkout=2027-08-22&adults=2)
-- 💶 **Total 2 personas** (vuelos 374 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **674 €** (337 €/persona) · con el alojamiento más barato **647 €** (323 €/persona)
+- 💶 **Total 2 personas** (vuelos 374 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **670 €** (335 €/persona) · con el alojamiento más barato **648 €** (324 €/persona)
 
 #### 🇦🇹 Viena (VIE) — 206 € ida y vuelta por persona
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
@@ -388,15 +392,11 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🚌 Llegar al aeropuerto (MAD) desde Bilbao: ~5 h y ~40 € por persona y trayecto · tren/bus Bilbao → Madrid + Cercanías/metro al aeropuerto [est.]
 - 🏠 **Alojamiento 2 personas · Viena** (2 noches, vie 20/08 → dom 22/08):
   - 🏙️ **En el centro:**
+    - **124 € total** (62 €/noche) · Cozy urban room near Prater · ★ 4.65 (26 reseñas) · a 1,3 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1486807586946115813?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
     - **166 € total** (83 €/noche) · Holiday in Center of Vienna · ★ 4.59 (256 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/956602313599110587?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
-    - **186 € total** (93 €/noche) · Central Vienna Private Room – Safe, Quiet Stay · ★ 4.59 (46 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1658063038162913701?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
-    - **195 € total** (98 €/noche) · Apartment in the center of Vienna · ★ 4.93 (274 reseñas) · a 1,7 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/50889643?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
-  - 💸 **Más barato, fuera del centro:**
-    - afueras · **135 € total** (68 €/noche) · Cute and Clean One Bedroom Apartment · ★ 4.75 (366 reseñas) · a 3,4 km del centro (~20 min transporte público [est.]) · **ahorras 31 €** frente al centro (≈11 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/53041907?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
-    - afueras · **140 € total** (70 €/noche) · Clean · ★ 4.62 (21 reseñas) · a 3,1 km del centro (~20 min transporte público [est.]) · **ahorras 26 €** frente al centro (≈6 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/37245774?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
-    - afueras · **150 € total** (75 €/noche) · Stadlau Budget City Apartment · ★ 4.79 (19 reseñas) · a 6,2 km del centro (~30 min transporte público [est.]) · **ahorras 16 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1667259593522426397?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
+    - **188 € total** (94 €/noche) · Close to U1 Nestroyplatz, Fast Wifi · ★ 4.53 (191 reseñas) · a 1,6 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1363044049869060486?check_in=2027-08-20&check_out=2027-08-22&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=Viena&checkin=2027-08-20&checkout=2027-08-22&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/Viena/homes?checkin=2027-08-20&checkout=2027-08-22&adults=2)
-- 💶 **Total 2 personas** (vuelos 412 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **738 €** (369 €/persona) · con el alojamiento más barato **707 €** (353 €/persona)
+- 💶 **Total 2 personas** (vuelos 412 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **696 €** (348 €/persona)
 
 #### 🇬🇧 Mánchester (MAN) — 207 € ida y vuelta por persona
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
@@ -407,14 +407,14 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🏠 **Alojamiento 2 personas · Mánchester** (2 noches, vie 06/08 → dom 08/08):
   - 🏙️ **En el centro:**
     - **156 € total** (78 €/noche) · Gay Hosts - Double Room with Private Bathroom · ★ 4.97 (867 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/3665223?check_in=2027-08-06&check_out=2027-08-08&adults=2) ✅ precio real
-    - **180 € total** (90 €/noche) · Quiet City Centre Apartment · ★ 4.85 (310 reseñas) · a 2,0 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/2185157?check_in=2027-08-06&check_out=2027-08-08&adults=2) ✅ precio real
+    - **178 € total** (89 €/noche) · Double bed near city center · ★ 4.93 (46 reseñas) · a 1,9 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/833133458275072882?check_in=2027-08-06&check_out=2027-08-08&adults=2) ✅ precio real
     - **192 € total** (96 €/noche) · En-suite room in 2-bed city apartment with gym · ★ 4.95 (22 reseñas) · a 1,6 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1755701006098138122?check_in=2027-08-06&check_out=2027-08-08&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
-    - afueras · **106 € total** (53 €/noche) · Clean & Cozy Double Room,  For Work or Leisure  · ★ 4.94 (31 reseñas) · a 4,3 km del centro (~25 min transporte público [est.]) · **ahorras 50 €** frente al centro (≈30 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1733311453827351071?check_in=2027-08-06&check_out=2027-08-08&adults=2) ✅ precio real
     - afueras · **108 € total** (54 €/noche) · Spacious Room | 20 Min Bus / 5 Min Drive to Etihad · ★ 4.93 (206 reseñas) · a 4,8 km del centro (~25 min transporte público [est.]) · **ahorras 48 €** frente al centro (≈28 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/30142101?check_in=2027-08-06&check_out=2027-08-08&adults=2) ✅ precio real
+    - afueras · **111 € total** (56 €/noche) · Room in a modern and spacious property · ★ 4.90 (105 reseñas) · a 11,1 km del centro (~40 min transporte público [est.]) · **ahorras 45 €** frente al centro (≈25 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1375309284949340765?check_in=2027-08-06&check_out=2027-08-08&adults=2) ✅ precio real
     - junto al aeropuerto · **120 € total** (60 €/noche) · City centre room, shared home – ladies or couples · ★ 4.55 (29 reseñas) · a 11,6 km del centro (~40 min transporte público [est.]) · **ahorras 36 €** frente al centro (≈16 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/1620306699864916934?check_in=2027-08-06&check_out=2027-08-08&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=M%C3%A1nchester&checkin=2027-08-06&checkout=2027-08-08&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/M%C3%A1nchester/homes?checkin=2027-08-06&checkout=2027-08-08&adults=2)
-- 💶 **Total 2 personas** (vuelos 414 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **730 €** (365 €/persona) · con el alojamiento más barato **680 €** (340 €/persona)
+- 💶 **Total 2 personas** (vuelos 414 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **730 €** (365 €/persona) · con el alojamiento más barato **682 €** (341 €/persona)
 
 ### 🗓️ Septiembre 2027
 
@@ -428,13 +428,13 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
   - 🏙️ **En el centro:**
     - **137 € total** (68 €/noche) · Seaside Suite  in Charming Home · ★ 4.69 (86 reseñas) · a 1,2 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/855103367099853575?check_in=2027-09-17&check_out=2027-09-19&adults=2) ✅ precio real
     - **160 € total** (80 €/noche) · Standard Studio in Birgu · ★ 4.89 (9 reseñas) · a 1,5 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1201949159675426063?check_in=2027-09-17&check_out=2027-09-19&adults=2) ✅ precio real
-    - **183 € total** (92 €/noche) · Airbnb Ellul in the heart of Valletta, Double Room · ★ 4.83 (144 reseñas) · a 0,1 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/31816397?check_in=2027-09-17&check_out=2027-09-19&adults=2) ✅ precio real
+    - **160 € total** (80 €/noche) · Sunny & cozy bedroom in Sliema · ★ 4.90 (29 reseñas) · a 1,9 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/12840118?check_in=2027-09-17&check_out=2027-09-19&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
-    - afueras · **63 € total** (32 €/noche) · Cozy Easygoing room in a shared art flat · ★ 4.83 (256 reseñas) · a 11,0 km del centro (~40 min transporte público [est.]) · **ahorras 74 €** frente al centro (≈54 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/21060083?check_in=2027-09-17&check_out=2027-09-19&adults=2) ✅ precio real
-    - afueras · **113 € total** (56 €/noche) · Room with private toilet in San Gwann/Sliema area · ★ 4.90 (72 reseñas) · a 3,1 km del centro (~20 min transporte público [est.]) · **ahorras 24 €** frente al centro (≈4 € netos tras ~20 € de transporte ida/vuelta al centro cada día [est.]) · [Airbnb](https://www.airbnb.es/rooms/790727427311778919?check_in=2027-09-17&check_out=2027-09-19&adults=2) ✅ precio real
+    - afueras · **120 € total** (60 €/noche) · A double bedroom in a shared apt · ★ 4.96 (155 reseñas) · a 10,9 km del centro (~40 min transporte público [est.]) · **ahorras 17 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/882608841822712009?check_in=2027-09-17&check_out=2027-09-19&adults=2) ✅ precio real
     - afueras · **123 € total** (62 €/noche) · Sleep in a 350-Year-Old Limestone House (room B) · ★ 4.83 (24 reseñas) · a 7,0 km del centro (~30 min transporte público [est.]) · **ahorras 14 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1632638163116202493?check_in=2027-09-17&check_out=2027-09-19&adults=2) ✅ precio real
+    - afueras · **126 € total** (63 €/noche) · Charming Suite in Sliema - 200m from Sea · ★ 4.63 (52 reseñas) · a 2,3 km del centro (~20 min transporte público [est.]) · **ahorras 11 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/1399076092954568519?check_in=2027-09-17&check_out=2027-09-19&adults=2) ✅ precio real
   - Comparar: [Booking con estas fechas](https://www.booking.com/searchresults.es.html?ss=La+Valeta&checkin=2027-09-17&checkout=2027-09-19&group_adults=2&no_rooms=1&order=price) · [más pisos en Airbnb](https://www.airbnb.es/s/La+Valeta/homes?checkin=2027-09-17&checkout=2027-09-19&adults=2)
-- 💶 **Total 2 personas** (vuelos 208 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **505 €** (252 €/persona) · con el alojamiento más barato **431 €** (215 €/persona)
+- 💶 **Total 2 personas** (vuelos 208 € + bus al aeropuerto ~160 € + alojamiento): durmiendo en el centro **505 €** (252 €/persona) · con el alojamiento más barato **488 €** (244 €/persona)
 
 #### 🇮🇪 Shannon (SNN) — 136 € ida y vuelta por persona 🔥 chollo
 - 🧭 Sale de un aeropuerto lejano (MAD): solo compensa si el precio lo justifica
@@ -459,8 +459,8 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 - 🏠 **Alojamiento 2 personas · Cagliari** (2 noches, vie 24/09 → dom 26/09):
   - 🏙️ **En el centro:**
     - **108 € total** (54 €/noche) · Sunny room stanza privata. · ★ 4.81 (355 reseñas) · a 0,6 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/28249182?check_in=2027-09-24&check_out=2027-09-26&adults=2) ✅ precio real
-    - **132 € total** (66 €/noche) · Luna Rossa room 2 · ★ 4.92 (39 reseñas) · a 1,2 km del centro (~15 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/40171583?check_in=2027-09-24&check_out=2027-09-26&adults=2) ✅ precio real
-    - **148 € total** (74 €/noche) · Guest House Sonnino 37 Cagliari -Small Double Room · ★ 4.76 (38 reseñas) · a 1,4 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1107047546798787906?check_in=2027-09-24&check_out=2027-09-26&adults=2) ✅ precio real
+    - **112 € total** (56 €/noche) · From Olesia private room. · ★ 4.76 (467 reseñas) · a 0,4 km del centro (~5 min andando [est.]) · [Airbnb](https://www.airbnb.es/rooms/29604555?check_in=2027-09-24&check_out=2027-09-26&adults=2) ✅ precio real
+    - **130 € total** (65 €/noche) · Nerino's room Large room in the Monte Claro area  · ★ 4.93 (15 reseñas) · a 1,7 km del centro (~15 min transporte público [est.]) · [Airbnb](https://www.airbnb.es/rooms/1730496771102472883?check_in=2027-09-24&check_out=2027-09-26&adults=2) ✅ precio real
   - 💸 **Más barato, fuera del centro:**
     - afueras · **100 € total** (50 €/noche) · Vittoria Rooms - Room a few steps from the sea · ★ 4.61 (137 reseñas) · a 5,8 km del centro (~25 min transporte público [est.]) · **ahorras 8 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/716324858537376171?check_in=2027-09-24&check_out=2027-09-26&adults=2) ✅ precio real
     - afueras · **100 € total** (50 €/noche) · Private Room near the Airport · ★ 4.65 (17 reseñas) · a 4,5 km del centro (~25 min transporte público [est.]) · **ahorras 8 €** frente al centro ⚠️ pero ir y volver al centro cada día (~20 € [est.]) se come el ahorro · [Airbnb](https://www.airbnb.es/rooms/2682163?check_in=2027-09-24&check_out=2027-09-26&adults=2) ✅ precio real
@@ -476,29 +476,30 @@ Vuelos: precio **por persona**, tarifa básica (sin maleta de cabina grande); ho
 | 🇬🇧 Londres (STN) 🔥 | vie 16/04 → dom 18/04 | SDR | 11:25 / 18:10 (Ryanair) | **78 €** | ~18 € · 1 h 25 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-04-16&dateIn=2027-04-18&originIata=SDR&destinationIata=STN&isReturn=true) |
 | 🇬🇧 Londres (STN) 🔥 | vie 29/01 → dom 31/01 | BIQ | 13:50 / 06:15 (Ryanair) | **33 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-01-29&dateIn=2027-01-31&originIata=BIQ&destinationIata=STN&isReturn=true) |
 | 🇬🇧 Londres (STN) 🔥 | vie 15/01 → dom 17/01 | BIQ | 13:50 / 06:15 (Ryanair) | **35 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&originIata=BIQ&destinationIata=STN&isReturn=true) |
-| 🇧🇪 Charleroi (CRL) 🔥 | vie 08/01 → dom 10/01 | BIQ | 15:35 / 12:45 (Ryanair) | **56 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&originIata=BIQ&destinationIata=CRL&isReturn=true) |
+| 🇧🇪 Charleroi (CRL) 🔥 | vie 08/01 → dom 10/01 | BIQ | 15:35 / 12:45 (Ryanair) | **54 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-01-08&dateIn=2027-01-10&originIata=BIQ&destinationIata=CRL&isReturn=true) |
 | 🇧🇪 Charleroi (CRL) 🔥 | vie 12/03 → dom 14/03 | BIQ | 15:35 / 12:45 (Ryanair) | **60 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-03-12&dateIn=2027-03-14&originIata=BIQ&destinationIata=CRL&isReturn=true) |
 | 🇬🇧 Edimburgo (EDI) 🔥 | vie 09/04 → dom 11/04 | SDR | 21:05 / 17:55 (Ryanair) | **115 €** | ~18 € · 1 h 25 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-04-09&dateIn=2027-04-11&originIata=SDR&destinationIata=EDI&isReturn=true) |
 | 🇧🇪 Charleroi (CRL) 🔥 | vie 15/01 → dom 17/01 | BIQ | 15:35 / 12:45 (Ryanair) | **70 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&originIata=BIQ&destinationIata=CRL&isReturn=true) |
-| 🇬🇧 Edimburgo (EDI) 🔥 | vie 07/05 → dom 09/05 | SDR | 21:05 / 17:55 (Ryanair) | **134 €** | ~18 € · 1 h 25 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-05-07&dateIn=2027-05-09&originIata=SDR&destinationIata=EDI&isReturn=true) |
+| 🇬🇧 Edimburgo (EDI) 🔥 | vie 07/05 → dom 09/05 | SDR | 21:05 / 17:55 (Ryanair) | **127 €** | ~18 € · 1 h 25 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-05-07&dateIn=2027-05-09&originIata=SDR&destinationIata=EDI&isReturn=true) |
 | 🇬🇧 Edimburgo (EDI) 🔥 | vie 14/05 → dom 16/05 | SDR | 21:05 / 17:55 (Ryanair) | **134 €** | ~18 € · 1 h 25 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-05-14&dateIn=2027-05-16&originIata=SDR&destinationIata=EDI&isReturn=true) |
-| 🇲🇦 Marrakech (RAK) 🔥 | vie 26/02 → dom 28/02 | ZAZ | 10:15 / 09:40 (Ryanair) | **60 €** | ~50 € · 4 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-02-26&dateIn=2027-02-28&originIata=ZAZ&destinationIata=RAK&isReturn=true) |
-| 🇮🇪 Dublín (DUB) 🔥 | vie 02/04 → dom 04/04 | BIQ | 18:40 / 14:10 (Ryanair) | **125 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-04-02&dateIn=2027-04-04&originIata=BIQ&destinationIata=DUB&isReturn=true) |
+| 🇮🇪 Dublín (DUB) 🔥 | vie 02/04 → dom 04/04 | BIQ | 18:40 / 14:10 (Ryanair) | **122 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-04-02&dateIn=2027-04-04&originIata=BIQ&destinationIata=DUB&isReturn=true) |
+| 🇲🇦 Marrakech (RAK) 🔥 | vie 26/02 → dom 28/02 | ZAZ | 10:15 / 09:40 (Ryanair) | **64 €** | ~50 € · 4 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-02-26&dateIn=2027-02-28&originIata=ZAZ&destinationIata=RAK&isReturn=true) |
 | 🇲🇦 Marrakech (RAK) 🔥 | vie 12/02 → dom 14/02 | ZAZ | 10:15 / 09:40 (Ryanair) | **64 €** | ~50 € · 4 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-02-12&dateIn=2027-02-14&originIata=ZAZ&destinationIata=RAK&isReturn=true) |
 | 🇮🇪 Dublín (DUB) 🔥 | vie 21/05 → dom 23/05 | BIQ | 18:40 / 14:10 (Ryanair) | **129 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-05-21&dateIn=2027-05-23&originIata=BIQ&destinationIata=DUB&isReturn=true) |
 | 🇲🇦 Marrakech (RAK) 🔥 | vie 19/02 → dom 21/02 | ZAZ | 10:15 / 09:40 (Ryanair) | **70 €** | ~50 € · 4 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-02-19&dateIn=2027-02-21&originIata=ZAZ&destinationIata=RAK&isReturn=true) |
-| 🇮🇪 Dublín (DUB) 🔥 | vie 30/04 → dom 02/05 | BIQ | 18:40 / 14:10 (Ryanair) | **142 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-04-30&dateIn=2027-05-02&originIata=BIQ&destinationIata=DUB&isReturn=true) |
-| 🇮🇹 Bergamo (BGY) 🔥 | vie 15/01 → dom 17/01 | ZAZ | 10:25 / 15:50 (Ryanair) | **81 €** | ~50 € · 4 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&originIata=ZAZ&destinationIata=BGY&isReturn=true) |
-| 🇲🇦 Tánger (TNG) 🔥 | vie 26/02 → dom 28/02 | MAD | 13:15 / 07:05 (Ryanair) | **30 €** | ~80 € · 5 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-02-26&dateIn=2027-02-28&originIata=MAD&destinationIata=TNG&isReturn=true) |
+| 🇮🇪 Dublín (DUB) 🔥 | vie 30/04 → dom 02/05 | BIQ | 18:40 / 14:10 (Ryanair) | **141 €** | ~32 € · 2 h 30 | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-04-30&dateIn=2027-05-02&originIata=BIQ&destinationIata=DUB&isReturn=true) |
+| 🇮🇹 Bergamo (BGY) 🔥 | vie 15/01 → dom 17/01 | ZAZ | 10:25 / 15:50 (Ryanair) | **82 €** | ~50 € · 4 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&originIata=ZAZ&destinationIata=BGY&isReturn=true) |
+| 🇲🇦 Tánger (TNG) 🔥 | vie 26/02 → dom 28/02 | MAD | 06:45 / 07:05 (Ryanair) | **30 €** | ~80 € · 5 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-02-26&dateIn=2027-02-28&originIata=MAD&destinationIata=TNG&isReturn=true) |
 | 🇮🇹 Bergamo (BGY) 🔥 | vie 25/06 → dom 27/06 | ZAZ | 14:10 / 19:25 (Ryanair) | **90 €** | ~50 € · 4 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-06-25&dateIn=2027-06-27&originIata=ZAZ&destinationIata=BGY&isReturn=true) |
 | 🇮🇹 Bergamo (BGY) 🔥 | vie 17/09 → dom 19/09 | ZAZ | 14:10 / 19:25 (Ryanair) | **91 €** | ~50 € · 4 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-09-17&dateIn=2027-09-19&originIata=ZAZ&destinationIata=BGY&isReturn=true) |
 | 🇬🇧 Birmingham (BHX) 🔥 | vie 15/01 → dom 17/01 | MAD | 21:55 / 09:05 (Ryanair) | **35 €** | ~80 € · 5 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-01-15&dateIn=2027-01-17&originIata=MAD&destinationIata=BHX&isReturn=true) |
 | 🇲🇦 Nador (NDR) 🔥 | vie 26/02 → dom 28/02 | MAD | 22:20 / 06:55 (Ryanair) | **38 €** | ~80 € · 5 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-02-26&dateIn=2027-02-28&originIata=MAD&destinationIata=NDR&isReturn=true) |
-| 🇲🇦 Tánger (TNG) 🔥 | vie 05/02 → dom 07/02 | MAD | 06:45 / 07:05 (Ryanair) | **38 €** | ~80 € · 5 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-02-05&dateIn=2027-02-07&originIata=MAD&destinationIata=TNG&isReturn=true) |
+| 🇲🇦 Nador (NDR) 🔥 | vie 19/02 → dom 21/02 | MAD | 22:20 / 06:55 (Ryanair) | **38 €** | ~80 € · 5 h | [ver](https://www.ryanair.com/es/es/trip/flights/select?adults=1&dateOut=2027-02-19&dateIn=2027-02-21&originIata=MAD&destinationIata=NDR&isReturn=true) |
 
 ## ⛷️ Esquí — viajes de 3-6 días (salidas entre lun 22/03 y lun 29/03)
 Mejor opción de vuelos para cada duración. B = Bilbao, A = Stuttgart. Cuando A va en tren, el tren lo calcula Claude (DB/SBB/ÖBB).
 - Sin vuelos encontrados hoy para esta ventana de fechas.
 
 ## 📉 Bajadas de precio (≥ 20 % frente al mínimo de días anteriores)
-- Ninguna hoy (o aún no hay histórico suficiente).
+- ZRH→KRK jue 25/03 09:30 (Air Serbia): 114 € (antes mín. 179 €, -36.3 %) [ver](https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjUoAWoFEgNaUkhyBRIDS1JLQgEBSAGIAQGYAQI=&hl=es&curr=EUR)
+- KRK→MUC dom 28/03 06:30 (KLM): 120 € (antes mín. 151 €, -20.5 %) [ver](https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAWoFEgNLUktyBRIDTVVDQgEBSAGIAQGYAQI=&hl=es&curr=EUR)
